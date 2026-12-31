@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.alyazidi260_sketch.twa",
+    "sha256_cert_fingerprints": ["C7:64:53:A9:A1:45:10:FB:6E:B9:CA:F4:9B:72:F9:72:FA:F6:5F:E5:3B:FD:67:DE:FE:3B:F6:71:CD:4F:05:E3"]
+  }
+}]
